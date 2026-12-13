@@ -25,7 +25,7 @@ https://github.com/user-attachments/assets/ea07289c-d29d-4f1e-982f-611f6590bdd1
 Add the library to your page:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/@fast-compose/compose-script@0.3.0/compose-script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fast-compose/compose-script@0.4.1/compose-script.js"></script>
 ```
 
 Then write Compose anywhere in the page:
